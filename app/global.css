@@ -1,0 +1,13 @@
+/* Outline the pie chart segments and legend circles */
+svg circle[fill="#FFFFFF"],
+svg circle[fill="white"],
+svg circle[fill="rgb(255, 255, 255)"] {
+  stroke: #F5F7F8;
+  stroke-width: 2;
+}
+
+/* Outline all legend circles in pie charts */
+svg g[opacity="1"] circle {
+  stroke: #F5F7F8;
+  stroke-width: 1.5;
+}
